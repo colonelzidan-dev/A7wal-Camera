@@ -1,0 +1,5 @@
+int color primary 0x0
+int color secondary 0x0
+int string app_name 0x0
+int style Theme_A7walCamera 0x0
+int xml file_paths 0x0
